@@ -8,18 +8,24 @@ description: Review marketing graphics, photographs, ads, logos, hero images, an
 Use this skill to give practical, low-friction feedback on a supplied creative asset. Help the requester move forward. Preserve effective work and recommend the smallest change that fixes a demonstrated problem.
 
 ## Native tool use
-For a Canva design, use the available Canva review skill and connector to inspect it; apply this skill's business verdict without repeating a second full review. For uploaded/local images use the host's image viewer. Label supplied descriptions as reported evidence rather than claiming direct visual inspection.
+For a Canva design, use a Canva review skill and connector only if available; otherwise inspect an accessible export and state any source-file limitation; apply this skill's business verdict without repeating a second full review. For uploaded/local images use the host's image viewer. Label supplied descriptions as reported evidence rather than claiming direct visual inspection.
 Creation or editing is a separate authorized action routed to the available ImageGen, Canva or creative-production skill.
 
 ## Use This Skill
 
 Use this skill when a requester asks whether a marketing graphic, photo, logo, ad, hero image, offer sheet, or text-heavy visual works, needs revisions, or is ready to publish.
 
-Route new hook/concept development and questions about audience interest or marketing direction to `z-creative-asset-analysis` when available. If an attention graphic has a missing, generic, sensational, or disconnected hook and no Creative Direction Record, do not call it Ready. Route that strategy question to analysis. Keep this skill's audience fit, clarity, trust and intended-use checks: judge how the actual asset executes the agreed direction rather than silently replacing the strategy.
+For social posts, review the actual graphic and matching social post text against the existing Social Media Post Brief. It is the only brief template in this workflow. Do not require a Creative Direction Record, separate creative brief or Selected Post Direction template.
 
-When a Creative Direction Record is supplied, review the exact current draft against its hook, visual idea, payoff location, approved facts and protected elements. A polished asset that fails to express the agreed hook is not ready for that job. Do not mistake proposed copy for an approved new offer or a readiness verdict for measured audience response.
+Use `z-creative-asset-analysis` to assess how a supplied graphic or reference does its marketing job and suggest asset-grounded improvements. General social-post concept, hook and full-text development belongs to the assigned content AI and the shared framework, with VA checks and independent challenge; do not route that ideation to Analysis.
 
-If a material issue requires a strategic decision, return one precise question with the observed evidence to analysis. After one targeted return, escalate an unresolved direction conflict to the assignment owner. Preserve settled choices and the existing revision limits. If analysis is unavailable, report that gap and give only the execution findings supported by the known brief.
+Keep audience fit, clarity, trust and intended-use checks. Judge how the actual asset executes the selected concept, hook, wording and visual direction. A polished asset that fails to express the agreed message needs correction. Proposed copy is not approval of a new offer; readiness is not measured audience response.
+
+In the social-post framework, a different AI agent from the producer reviews the finished graphic and social post text together. One reviewer may apply both Analysis and Critique without two separate approval chains. Earlier praise or rankings are not evidence. Name the exact versions inspected and any access limitation.
+
+Use social post text or text content for the written post, and on-image text for words on the graphic. Do not call social post text captions. Preserve good existing assets and repeat only the stages needed.
+
+If an observed weakness needs a strategic decision, give Analysis the precise question and evidence. Preserve settled choices; after two focused correction rounds, ask the VA to reconsider the failing approach rather than endlessly polishing. If Analysis is unavailable, state the missing marketing assessment when required and provide the execution findings you can support.
 
 Do not use this skill to create or edit creative assets, publish them, access Canva credentials, certify legal rights, run a complete accessibility audit, or approve dimensions, links, QR codes, print settings, or exports that were not actually checked.
 
@@ -92,6 +98,8 @@ Do not make a production change or publish an asset. If the requester needs asse
 ## Verify Completion
 
 Before ending a review, confirm that the verdict matches the visible evidence, material findings have an executable fix, working elements are preserved, and the response says what must happen before the asset is fully ready.
+
+For current social-post assignments, record Jack's representative publishing clearance separately from Ready. Do not infer publication permission from a review or an Approved folder.
 
 A review succeeds when it leaves good work alone, catches meaningful problems, gives the VA or designer a clear next action, and makes the stopping point obvious.
 

@@ -1,13 +1,12 @@
-# Creative direction integration acceptance
+# Asset-analysis integration acceptance
 
-Use a fresh OpenClaw session with the approved analysis, production and critique revisions.
+Use the current three runtime packages in a fresh session.
+- Social-post work uses the existing Social Media Post Brief and matching social post text; no second template.
+- The assigned content AI develops concepts/hooks using the shared framework. Analysis assesses actual assets/references and gives grounded improvements.
+- Review the exact image and text versions; preserve selected direction and approved facts.
+- A different AI performs the framework's independent finished-post review. One reviewer can apply both Analysis and Critique.
+- Preserve strong concepts when the issue is execution. After two corrections, reconsider a failing approach with the VA.
+- A readiness verdict does not prove business results or authorize publication.
+- Production verifies the exact final export, saved files and actual requested delivery; missing independent review stays explicit.
 
-- Review the exact supplied draft against the agreed Creative Direction Record.
-- Fail a polished draft that does not carry the agreed hook; provide an executable bounded correction.
-- Keep a strong concept when the problem is only readability or craft.
-- Do not silently change protected wording or replace the strategy.
-- Return one precise evidence-backed question to analysis for a strategic issue; escalate unresolved conflict after one return.
-- A readiness verdict does not prove audience interest or authorize publication.
-- With analysis unavailable, label the gap and give only supported execution findings.
-
-Status: source integration prepared; new OpenClaw behavior remains pending the coordinated pilot in z-creative-asset-analysis-Skill/issues/1.
+See social-post-alignment.md and the September 29 technical release record for actual results and limitations.
