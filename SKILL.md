@@ -108,3 +108,7 @@ A review succeeds when it leaves good work alone, catches meaningful problems, g
 - Read [asset checklists](references/asset-checklists.md) for focused checks by creative type.
 - Read [channel and production notes](references/channel-and-production-notes.md) only for a stated publishing channel or supplier requirement.
 - Read [response patterns](references/response-patterns.md) when selecting the concise output format.
+
+## Social-post operating sources
+
+Read the current [shared framework](https://app.notion.com/p/3e4a3e33d581811f9983cb136fbc7fe3) for the social-post process. Use its [Social Media Post Brief](https://app.notion.com/p/3eaa3e33d5818057a095cf3b35d2a1e9) as the only brief template. Supplied copies of an assignment brief may be used when direct Notion access is unavailable; state any material access gap.
