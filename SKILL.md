@@ -99,6 +99,8 @@ Do not make a production change or publish an asset. If the requester needs asse
 
 Before ending a review, confirm that the verdict matches the visible evidence, material findings have an executable fix, working elements are preserved, and the response says what must happen before the asset is fully ready.
 
+- Filing: if you save a review note, contact sheet or evidence file, hand it to `z-files-folders` to place in the assignment's Assignment-Records. Do not create a new folder scheme here.
+
 For current social-post assignments, record Jack's representative publishing clearance separately from Ready. Do not infer publication permission from a review or an Approved folder.
 
 A review succeeds when it leaves good work alone, catches meaningful problems, gives the VA or designer a clear next action, and makes the stopping point obvious.
